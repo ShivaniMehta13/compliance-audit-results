@@ -1,0 +1,6 @@
+{
+  "name": "Compliance Audit Results",
+  "description": "Clean, minimal dashboard to view, filter, and inspect compliance audit results from PostgreSQL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
